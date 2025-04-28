@@ -11,16 +11,30 @@ The goal is to combine user needs, transportation availability, and environmenta
      _A user of the platform who plans and executes travel routes_
  - **LightSpeed Platform** <br>
      _The backend system responsible for managing travelers, travel searches, alternatives, vehicle updates, and stop data_
+ - **User Settings** <br>
+     _Configuration for a traveler's preferred mode of travel (fast, cheap, green) and preferred transportation types (bus, tram, metro, etc.)_
+ - **LightSpeed Platform** <br>
+     _The backend system responsible for managing travelers, their settings, travel searches, proposed travel alternatives, vehicle location updates, and stop information (it also generates seasonal trend reports for analytical purposes)_
  - **External Transportation System** <br>
-     _Third-party real-world systems (e.g., city transit providers or taxi companies) that supply vehicle and delay updates_
+     _Third-party real-world systems (e.g., city transit providers or taxi companies) that operate vehicles and supply live location and delay updates to the platform_
  - **Vehicle** <br>
      _Actual transportation vehicles (buses, trams, metros) serving stops_
  - **Stops and Locations** <br>
-     _Physical points in space where vehicles stop, or locations that travelers can visit_
+     _Physical points in space where vehicles stop, end, or board travelers; general physical coordinates/locations serve as a base type for stops_
+ - **Travel Search** <br>
+    _Represents a traveler's initiated search for available travel alternatives, including the desired departure or arrival time and applicable route filters_
+ - **Travel Alternative**
+    _A proposed complete travel route for a traveler, made up of one or more travel segments, optimized according to traveler's criteria_
+ - **Travel Segment** <br>
+    _A piece of a Travel Alternative representing travel between two stops using a specific transportation mode_
  - **Personal Statistics** <br>
     _Reports generated for travelers regarding their travel emissions and expenditures_
  - **Seasonal Trend Reports** <br>
     _Aggregated reports produced by data analysts, based on travel patterns observed over time_
+ - **Data Analyst**
+    _Users who interact with the LightSpeed platform to analyze seasonal trend reports and demographic travel behaviors_
+ - **Vehicle Locaion Update**
+    _Real-time delay and timing updates for vehicles, influencing available travel alternatives and journey times_
 
 #### Core Features
  - **Personalized Route Search** <br>
