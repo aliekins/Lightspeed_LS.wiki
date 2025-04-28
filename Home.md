@@ -42,3 +42,4 @@ The goal is to combine user needs, transportation availability, and environmenta
 
 #### Domain Model
 
+
