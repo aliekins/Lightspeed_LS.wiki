@@ -41,4 +41,4 @@ The goal is to combine user needs, transportation availability, and environmenta
  - Advanced predictive travel time estimation using machine learning
 
 #### Domain Model
-![LS domain model](../domainDiagram/svg/Domain_model_final.svg)
+![LS domain model](https://github.com/aliekins/Lightspeed_LS/blob/main/domainDiagram/svg/Domain_model_final.svg)
