@@ -56,3 +56,4 @@ The goal is to combine user needs, transportation availability, and environmenta
 
 #### Domain Model
 ![LS domain model](https://github.com/aliekins/Lightspeed_LS/blob/main/domainDiagram/svg/Domain_model_final.svg)
+_Can be found inside domainDiagram/svg file_
