@@ -6,7 +6,7 @@ The system integrates multiple modes of transportation (bus, tram, metro, bicycl
 
 The goal is to combine user needs, transportation availability, and environmental considerations into a seamless route planning experience. <br>
 
-Main Concepts:
+#### Main Concepts:
  - **Traveler** <br>
      _A user of the platform who plans and executes travel routes_
  - **LightSpeed Platform** <br>
@@ -21,3 +21,24 @@ Main Concepts:
     _Reports generated for travelers regarding their travel emissions and expenditures_
  - **Seasonal Trend Reports** <br>
     _Aggregated reports produced by data analysts, based on travel patterns observed over time_
+
+#### Core Features:
+ - **Personalized Route Search** <br>
+   _Based on user preferences like speed, cost, environmental impact, and transportation modes_
+ - **Multi-modal Travel Alternatives** <br>
+    _Routes combining different types of transportation, optimized for user's criteria_
+ - **Real-time Adaptation** <br>
+   _Updates travel plans based on live vehicle data_
+ - **Accessibility Filters** <br>
+    _Route searches can consider wheelchair accessibility and other mobility constraints_
+ - **Carbon Tracking** <br>
+    _Measures and reports on emissions saved based on transportation choices_
+ - **Analytics Platform** <br>
+    _Allows Data Analysts to view seasonal and demographic travel trends_
+
+#### Important Extensions:
+ - Dynamic ticket purchasing and reservation system
+ - Advanced predictive travel time estimation using machine learning
+
+#### Domain Model:
+
