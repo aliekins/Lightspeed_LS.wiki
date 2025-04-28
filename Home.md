@@ -31,9 +31,9 @@ The goal is to combine user needs, transportation availability, and environmenta
     _Reports generated for travelers regarding their travel emissions and expenditures_
  - **Seasonal Trend Reports** <br>
     _Aggregated reports produced by data analysts, based on travel patterns observed over time_
- - **Data Analyst**
+ - **Data Analyst** <br>
     _Users who interact with the LightSpeed platform to analyze seasonal trend reports and demographic travel behaviors_
- - **Vehicle Locaion Update**
+ - **Vehicle Locaion Update** <br>
     _Real-time delay and timing updates for vehicles, influencing available travel alternatives and journey times_
 
 #### Core Features
